@@ -1,3 +1,3 @@
-The existing wiki pages at SourceForge need to be converted to Github (volunteers??).  Until I (or someone) gets around to it, I'll just link to the SF wiki for now:
+Plugin documentation on this wiki includes a User's Guide, HOWTOs, and an FAQ.
 
-http://sourceforge.net/p/sagetv-addons/wiki-sdepg/browse_pages/
+This plugin has versions for both SageTV v7.1.9 (the final commercial release) and for SageTV 9.0 (the first open source release).  The user's guide is applicable to both releases.  This is likely to change over time and when it does, the user's guide wiki will denote when things differ.  Problems/errors with the user's guide should be raised as project issues to be corrected.
