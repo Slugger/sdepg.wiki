@@ -28,9 +28,10 @@ Though this is a native SageTV plugin, there are some special installation and u
 # System Requirements
 To use this plugin, you need:
 
-  * SageTV v7.1.9 server (nothing older nor nothing newer will work)
+  * SageTV v7.1.9+ server (nothing older will work)
+    * There are different versions of this plugin depending on if you're running SageTV 7 or SageTV 9+; you will only be able to install the appropriate version for your system and the other will be marked as incompatible by the SageTV plugin manager
   * Windows and Linux servers supported
-  * Java 7 (Java 8 untested, *probably* will work, but no promises)
+  * Java 7 (Java 8 tested for SageTV 9+ version only, but Java 8 should be fine for either release)
 
 All of these prerequisites are enforced by the SageTV plugin manager.
 
