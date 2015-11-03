@@ -74,7 +74,7 @@ Before you restart SageTV, you need to register all the lineups you wish to acce
 
 This must be done using the JSON service API.  If you have the web UI plugin installed then the sdepg plugin includes modules that add web based configuration tools to the web ui.  Simply visit the home page (or any page) in your web ui after installing the sdepg plugin.  You will see a new menu item called **Schedules Direct**.  Be sure that you've already configured the plugin with your Schedules Direct credentials before loading any of these web pages.  Click on **Configure Lineups**.  Use the search box to locate your lineups and add them to your account.  Be sure the lineups you've added show up at the top of the page under **Configured Headends**.  Once you see them there then they are registered and you may continue.  Use the **Status** web page to view the current status of your account and the Schedules Direct service.
 
-**NOTE:** If you do not use the web ui plugin then you must configure your Schedules Direct account using the bundled command line tool.  See [this page](SdEpgCmdLineConfig) for those details.
+**NOTE:** If you do not use the web ui plugin then you must configure your Schedules Direct account using the bundled command line tool.  See [this page](https://github.com/Slugger/sdepg/wiki/HOWTO:-Command-Line-Usage) for those details.
 
 ## Restart SageTV
 You must now restart SageTV, even if you haven't been told it's necessary.  It **is** necessary to restart SageTV at this time in order for the EPG plugin hook to be properly configured.
