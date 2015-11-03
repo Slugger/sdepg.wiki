@@ -6,11 +6,11 @@ If you do not use the web UI plugin then you must configure the Schedules Direct
 
 Open a command line and go to the following directory:
 
-`\SageTV\plugins\sdepg\tools\`
+`\SageTV\plugins\sdepg\tools\grabber\bin`
 
 From there, execute the following command:
 
-`java -jar sdjson.jar --username [id] --password [password] info`
+`sdjson-grabber --username [id] --password [password] info`
 
 Substitute the id and password with your Schedules Direct info.  You may also have to replace `java` with the full path to the java executable on your system.
 
@@ -20,13 +20,13 @@ You should get output similar to the following:
 
 Now use the tool to add your lineups to your account:
 
-`java -jar sdjson.jar --username [id] --password [password] add --id PC:90210`
+`sdjson-grabber --username [id] --password [password] add --id PC:90210`
 
 The headend id, `--id` option above, must be a valid headend id recognized by Schedules Direct.  Every account can only have so many headends registered.  Use the `info` command to see the limits for your account.  Users may only make a small number of changes per day to their registered headends.
 
 ***Tip:*** You can list all of the headends for a given zip/postal code using `search` with the `--zip-code [zip] --country [country]` options.  This is how you should find the headend ids you wish to register with your account.  **Remember,** the lineups you have registered at the Schedules Direct web site mean nothing and are not registered to your JSON service account.  You **must** do this initial configuration.
 
-`java -jar sdjson.jar --username id --password pwd search --zip-code 90210 --country US`
+`sdjson-grabber --username id --password pwd search --zip-code 90210 --country USA`
 
 ~~~~~~
 Available headends for zip '90210'
